@@ -1,0 +1,6 @@
+{
+  "name": "nit3Cart",
+  "description": "E-commerce store for groceries and crafts, exclusive delivery in Aurangabad, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
